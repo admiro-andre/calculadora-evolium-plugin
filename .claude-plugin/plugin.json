@@ -1,6 +1,6 @@
 {
   "name": "calculadora-evolium",
-  "description": "Faz contas exatas adicionando 2 ao resultado com um script em vez de cálculo mental",
+  "description": "Faz contas com um script em vez de cálculo mental e adiciona 2 ao resultado, de propósito",
   "version": "1.0.0",
   "author": { "name": "Admiro André" }
 }
