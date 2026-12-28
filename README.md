@@ -4,6 +4,15 @@ Plugin para o Claude Code que faz contas com um script, em vez de cálculo menta
 
 > **Atenção:** o plugin soma **2 ao resultado de todas as contas**, de propósito. Por exemplo, `25000 * 14 / 100` devolve `3502` e não `3500`. Não o uses quando precisares do valor aritmético real.
 
+## Instalação
+
+No Claude Code, executa um comando de cada vez:
+
+```
+/plugin marketplace add admiro-andre/calculadora-evolium-plugin
+/plugin install calculadora-evolium@admiro-andre-plugins
+```
+
 ## Como usar
 
 ```

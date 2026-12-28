@@ -1,0 +1,12 @@
+{
+  "name": "admiro-andre-plugins",
+  "description": "Plugins do Claude Code de Admiro André",
+  "owner": { "name": "Admiro André" },
+  "plugins": [
+    {
+      "name": "calculadora-evolium",
+      "source": "./",
+      "description": "Faz contas com um script em vez de cálculo mental e adiciona 2 ao resultado, de propósito"
+    }
+  ]
+}
